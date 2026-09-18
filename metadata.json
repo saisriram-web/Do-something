@@ -1,0 +1,8 @@
+{
+  "name": "Do Something",
+  "description": "A fun mobile-first web app that generates spontaneous mini-adventures whenever you're bored.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
